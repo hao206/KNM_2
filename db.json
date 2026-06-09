@@ -1,0 +1,355 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "name": "System Administrator",
+      "email": "admin@navigator.edu",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200",
+      "banned": false,
+      "language": "vi",
+      "createdAt": "2026-06-06T09:49:22.956Z"
+    },
+    {
+      "id": "usr_std1",
+      "username": "student",
+      "password": "password123",
+      "role": "student",
+      "name": "Nguyen Van A",
+      "email": "student@navigator.edu",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "banned": true,
+      "language": "vi",
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "usr_std2",
+      "username": "mary_smith",
+      "password": "password123",
+      "role": "student",
+      "name": "Mary Smith",
+      "email": "mary@navigator.edu",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200",
+      "banned": false,
+      "language": "en",
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc_canteen",
+      "name": "Military Campus Canteen / Nhà ăn Quân sự",
+      "category": "Food & Dining",
+      "descriptionVi": "Nhà ăn sinh viên phục vụ 3 bữa mỗi ngày với thực đơn đa dạng, giá cả phải chăng. Có khu vực rửa tay và khay ăn tiệt trùng sạch sẽ.",
+      "descriptionEn": "The student cafeteria serves 3 meals a day with a varied menu at affordable prices. It features clean handwashing stations and sterilized food containers.",
+      "address": "Khu liên hợp Nhà ăn A1, Tầng 1 / A1 Cafeteria Complex, 1st Floor",
+      "openingHoursVi": "06:00 - 08:00, 11:00 - 13:00, 17:00 - 19:00",
+      "openingHoursEn": "06:00 AM - 08:00 AM, 11:00 AM - 01:00 PM, 05:00 PM - 07:00 PM",
+      "photos": [
+        "https://images.unsplash.com/photo-1567521464027-f127ff1443cd?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4.5,
+      "numRatings": 2,
+      "googleMapsLink": "https://maps.google.com/?q=Student+Cafeteria",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_dorm_b",
+      "name": "Zone B Dormitories / Ký túc xá Khu B",
+      "category": "Dormitory",
+      "descriptionVi": "Khu ký túc xá hiện đại dành riêng cho tân sinh viên, phòng trang bị 8 giường tầng, có tủ đồ riêng, WiFi tốc độ cao và nhà vệ sinh khép kín.",
+      "descriptionEn": "Modern dormitory area dedicated to freshmen, rooms equipped with 8 bunk beds, personal lockers, high-speed WiFi, and private bathrooms.",
+      "address": "Đường Nội Bộ 3, Kế bên Sân Bóng Đá / Internal Road 3, Next to the Football Field",
+      "openingHoursVi": "Mở cửa 24/7 (Giờ giới nghiêm: 23:00)",
+      "openingHoursEn": "Open 24/7 (Curfew: 11:00 PM)",
+      "photos": [
+        "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&q=80&w=800",
+        "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4.2,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=University+Dormitory",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_atm",
+      "name": "Agribank Campus ATM / Trụ ATM Agribank",
+      "category": "Transportation",
+      "descriptionVi": "Điểm rút tiền ATM tiện lợi ngay trong khuôn viên trường, hỗ trợ thẻ của tất cả các ngân hàng nội địa và quốc tế.",
+      "descriptionEn": "Convenient ATM location inside the campus, supporting cards from all domestic and international banks.",
+      "address": "Sảnh tòa nhà hành chính trung tâm (Tòa A) / Lobby of the central registration building (Block A)",
+      "openingHoursVi": "24/7",
+      "openingHoursEn": "24/7",
+      "photos": [
+        "https://images.unsplash.com/photo-1563013544-824ae1d704d3?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 3.8,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=Agribank+ATM",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_infirmary",
+      "name": "Campus Infirmary / Phòng Y tế Học đường",
+      "category": "Healthcare",
+      "descriptionVi": "Nơi hỗ trợ chăm sóc sức khỏe ban đầu, phát thuốc miễn phí theo bảo hiểm y tế sinh viên và sơ cứu khẩn cấp.",
+      "descriptionEn": "Provides basic healthcare support, free prescribed medications under student health insurance, and emergency first aid.",
+      "address": "Block C, Tầng trệt, Phòng 102 / Block C, Ground Floor, Room 102",
+      "openingHoursVi": "07:30 - 11:30, 13:30 - 17:00 (Sơ cứu hỗ trợ 24/7 qua hotline nội bộ)",
+      "openingHoursEn": "07:30 AM - 11:30 AM, 01:30 PM - 05:00 PM (Emergency 24/7 support via hotline)",
+      "photos": [
+        "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4.8,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=Infirmary",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_sports",
+      "name": "Multi-purpose Sports Complex / Khu liên hợp Thể thao",
+      "category": "Sports Facilities",
+      "descriptionVi": "Khu phức hợp thể thao đa năng gồm sân bóng cỏ nhân tạo, sân bóng rổ, bóng chuyền và đường chạy bộ hiện đại.",
+      "descriptionEn": "A versatile sports complex featuring artificial turf football fields, basketball courts, volleyball courts, and a modern running track.",
+      "address": "Phía sau ký túc xá Khu B / Behind Dormitory Area B",
+      "openingHoursVi": "05:00 - 21:30",
+      "openingHoursEn": "05:00 AM - 09:30 PM",
+      "photos": [
+        "https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4.6,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=Sports+Complex",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_gathering",
+      "name": "Hero Plaza & Gathering Point / Quảng trường Anh Hùng",
+      "category": "Entertainment",
+      "descriptionVi": "Điểm tập trung tập đội ngũ quân sự buổi sáng và địa điểm tổ chức các hoạt động văn nghệ giao lưu ngoài trời.",
+      "descriptionEn": "Morning gathering spot for military squad training, and a primary staging ground for outdoor student cultural exchanges.",
+      "address": "Khu vực Trung tâm Khu A / Center of Area A",
+      "openingHoursVi": "Mở cửa 24/7",
+      "openingHoursEn": "Open 24/7",
+      "photos": [
+        "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=Central+Plaza",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    },
+    {
+      "id": "loc_student_affairs",
+      "name": "Student Affairs Office / Văn phòng Ban công tác Sinh viên",
+      "category": "Study Areas",
+      "descriptionVi": "Văn phòng hành chính giải quyết các vấn đề đăng ký lưu trú, thẻ sinh viên, chế độ chính sách và các thủ tục hành chính.",
+      "descriptionEn": "Administrative office handling residency registration, student IDs, insurance policies, and various other student administrative services.",
+      "address": "Tòa nhà Hành chính A1, Phòng 101 / Block A1 Admin Building, Room 101",
+      "openingHoursVi": "08:00 - 11:30, 13:30 - 16:30 (Thứ Hai - Thứ Sáu)",
+      "openingHoursEn": "08:00 AM - 11:30 AM, 01:30 PM - 04:30 PM (Monday - Friday)",
+      "photos": [
+        "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+      ],
+      "rating": 4.3,
+      "numRatings": 1,
+      "googleMapsLink": "https://maps.google.com/?q=Student+Affairs+Office",
+      "approved": true,
+      "createdAt": "2026-06-06T09:49:22.957Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post1",
+      "userId": "usr_std1",
+      "username": "Nguyen Van A",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "caption": "Mọi người ơi cho mình hỏi cơm trưa ở nhà ăn quân sự hôm nay có món gì ngon vậy ạ? Nhìn chung đồ ăn ở đây khá ổn áp, giá sinh viên 25k một phần no căng bụng luôn ý!",
+      "images": [
+        "https://images.unsplash.com/photo-1567521464027-f127ff1443cd?auto=format&fit=crop&q=80&w=800"
+      ],
+      "locationTagId": "loc_canteen",
+      "locationTagName": "Military Campus Canteen / Nhà ăn Quân sự",
+      "likes": [
+        "usr_std2"
+      ],
+      "reports": [],
+      "approved": true,
+      "pinned": true,
+      "category": "Food",
+      "createdAt": "2026-06-06T04:49:22.957Z"
+    },
+    {
+      "id": "post2",
+      "userId": "usr_std2",
+      "username": "Mary Smith",
+      "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200",
+      "caption": "Loving the sports complex here! Just did 5 laps on the running track. It gets a bit crowded around 5:30 PM, so I recommend going slightly earlier if you enjoy a quiet jog.",
+      "images": [
+        "https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&q=80&w=800"
+      ],
+      "locationTagId": "loc_sports",
+      "locationTagName": "Multi-purpose Sports Complex / Khu liên hợp Thể thao",
+      "likes": [
+        "usr_std1"
+      ],
+      "reports": [],
+      "approved": true,
+      "pinned": false,
+      "category": "Campus Life",
+      "createdAt": "2026-06-06T07:49:22.957Z"
+    },
+    {
+      "id": "post3",
+      "userId": "usr_std1",
+      "username": "Nguyen Van A",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "caption": "Mẹo sống sót ngày đầu tiên: Các bạn tân sinh viên nhớ đem theo bàn chải, kem đánh răng, và móc quần áo nhé. KTX Khu B chuẩn bị sẵn giường thảm nhưng đồ vệ sinh cá nhân thì tự mua ở văn phòng KTX nha.",
+      "images": [],
+      "likes": [],
+      "reports": [],
+      "approved": true,
+      "pinned": false,
+      "category": "Tips & Tricks",
+      "createdAt": "2026-06-05T09:49:22.957Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt1",
+      "postId": "post1",
+      "userId": "usr_std2",
+      "username": "Mary Smith",
+      "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200",
+      "content": "Yes! The grilled pork ribs today are absolute fire. Definitely try them!",
+      "reports": [],
+      "approved": true,
+      "createdAt": "2026-06-06T05:49:22.957Z"
+    },
+    {
+      "id": "cmt2",
+      "postId": "post1",
+      "userId": "usr_admin",
+      "username": "admin",
+      "userAvatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=200",
+      "content": "Thời gian phục vụ buổi trưa là từ 11:00 đến 13:00, các bạn lưu ý đi đúng giờ để luôn có đồ ăn nóng hổi nhé.",
+      "reports": [],
+      "approved": true,
+      "createdAt": "2026-06-06T06:19:22.957Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rv1",
+      "locationId": "loc_canteen",
+      "userId": "usr_std1",
+      "username": "Nguyen Van A",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "rating": 5,
+      "comment": "Cơm ngon, nóng sốt, cô múc rất đầy đặn luôn. Chỗ ngồi mát mẻ sạch sẽ.",
+      "createdAt": "2026-06-05T23:49:22.957Z"
+    },
+    {
+      "id": "rv2",
+      "locationId": "loc_canteen",
+      "userId": "usr_std2",
+      "username": "Mary Smith",
+      "userAvatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=200",
+      "rating": 4,
+      "comment": "Great value for students. Clean spaces and staff are very disciplined!",
+      "createdAt": "2026-06-05T21:49:22.957Z"
+    },
+    {
+      "id": "rv3",
+      "locationId": "loc_dorm_b",
+      "userId": "usr_std1",
+      "username": "Nguyen Van A",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "rating": 4,
+      "comment": "KTX mới tinh tươm, rất yên tĩnh thích hợp học tập. Chỉ tiếc là tối hơi muộn mới mở máy lạnh.",
+      "createdAt": "2026-06-06T03:49:22.957Z"
+    },
+    {
+      "id": "rv4",
+      "locationId": "loc_atm",
+      "userId": "usr_std1",
+      "username": "Nguyen Van A",
+      "userAvatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200",
+      "rating": 4,
+      "comment": "Rút tiền nhanh tiện lợi, lúc nào cũng dồi dào tiền mặt không sợ hụt nha.",
+      "createdAt": "2026-06-06T08:49:22.957Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann1",
+      "titleVi": "Thông báo về giờ giới nghiêm tại Ký túc xá Khu B",
+      "titleEn": "Notice on Curfew Hours at Zone B Dormitory",
+      "contentVi": "Ban Quản lý Ký túc xá thông báo: Giờ khóa cổng ký túc xá là đúng 23:00 hàng ngày. Sinh viên có việc khẩn cấp cần báo cáo phòng tự quản hoặc bảo vệ để được hỗ trợ mở cửa đặc biệt.",
+      "contentEn": "The Dormitory Management announces: The gate closure curfew is strictly at 11:00 PM matches daily. Students with emergencies must report to supervisors or guard teams to trigger special entry.",
+      "pinned": true,
+      "createdAt": "2026-06-04T09:49:22.957Z"
+    },
+    {
+      "id": "ann2",
+      "titleVi": "Khám sức khỏe đầu khóa học dành cho Tân sinh viên khóa mới",
+      "titleEn": "Freshmen Mandatory Health Checkups Induction",
+      "contentVi": "Tất cả tân sinh viên cần mang theo sổ bảo hiểm y tế và chứng minh thư đến Phòng Y tế Học đường tại Block C để thực hiện kiểm tra sức khỏe từ ngày 10/06 đến ngày 15/06/2026.",
+      "contentEn": "All incoming freshmen must present their medical insurance sheets and National IDs at the Block C Infirmary to undergo introductory diagnostics between June 10 and June 15, 2026.",
+      "pinned": false,
+      "createdAt": "2026-06-05T21:49:22.957Z"
+    }
+  ],
+  "favorites": [],
+  "faqs": [
+    {
+      "id": "faq1",
+      "questionVi": "Nhà ăn quân sự nằm ở đâu và mở cửa giờ nào?",
+      "questionEn": "Where is the military cafeteria and when does it open?",
+      "answerVi": "Nhà ăn phục vụ bữa sáng 06:00-08:00, trưa 11:00-13:00, tối 17:00-19:00 tại Khu liên hợp Nhà ăn A1, Tầng 1.",
+      "answerEn": "It organizes breakfast at 06:00-08:00 AM, lunch 11:00-01:00 PM, dinner 05:00-07:00 PM daily in A1 Cafeteria block on the 1st level.",
+      "category": "Cafeteria"
+    },
+    {
+      "id": "faq2",
+      "questionVi": "Tôi có thể rút tiền ATM ở đâu gần nhất?",
+      "questionEn": "Where is the nearest ATM?",
+      "answerVi": "Trụ rút tiền ATM của Agribank nằm ngay sảnh tòa nhà hành chính trung tâm (Tòa A), phục vụ 24/7.",
+      "answerEn": "The nearest Agribank ATM resides inside the major Lobby of the Central Block A administration structure, accessible 24/7.",
+      "category": "ATM"
+    },
+    {
+      "id": "faq3",
+      "questionVi": "Khu vực ký túc xá có phủ sóng mạng wifi không?",
+      "questionEn": "Is there wireless internet in the dorms?",
+      "answerVi": "Có, Ký túc xá Khu B được trang bị mạng WiFi tốc độ cao miễn phí. Thông tin mật khẩu đăng nhập dán tại bảng tin tầng trệt mỗi block.",
+      "answerEn": "Yes, Zone B Dorm is completely outfitted with free high-capacity WiFi networks. Connection passwords are displayed on structural boards on the ground floor.",
+      "category": "WiFi"
+    },
+    {
+      "id": "faq4",
+      "questionVi": "Cần mang những vật dụng gì cho ngày đầu tiên tập trung?",
+      "questionEn": "What should I bring on my first training day?",
+      "answerVi": "Hãy đem theo giấy báo tập trung, đồ vệ sinh cá nhân (bàn chải, xà phòng, khăn mặt), bàn là quần áo, giày bít mũi thể thao, và tinh thần thể chất sẵn sàng!",
+      "answerEn": "Please arrive carrying official registration transcripts, private shower kits (brushes, towels, soaps), iron, complete sneakers, and strong stamina!",
+      "category": "First Day"
+    },
+    {
+      "id": "faq5",
+      "questionVi": "Nội quy ứng xử văn hóa cơ bản của học viên là gì?",
+      "questionEn": "What are the main campus conduct guidelines?",
+      "answerVi": "Đi xe tắt máy dắt bộ khi vào cổng, đeo thẻ sinh viên đầy đủ, tắt thiết bị điện khi rời phòng KTX, tôn trọng huấn luyện viên và tuân thủ giờ giấc báo thức.",
+      "answerEn": "Walk motorbikes past main entry gates, display student identity cards publicly, power off electronics when quitting dorms, respect officers, and adhere strictly to morning drills.",
+      "category": "Rules"
+    }
+  ]
+}

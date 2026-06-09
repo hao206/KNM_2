@@ -1,0 +1,6 @@
+{
+  "name": "Freshman Navigator Community",
+  "description": "A comprehensive student community navigation and peer support platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
